@@ -1,4 +1,4 @@
-# 
+# high-frequency birdeye sniper bot | contract-verification + meme-coin-scanning offers the most advanced birdeye sniper bot, with contract-verification and meme-coin-scanning.
 
 
 
